@@ -655,7 +655,7 @@ var UPDATES = [
   {
     type: "major",
     kicker: "Major Update",
-    title: "Scam Detector 1.5 & AI Text Reasoning",
+    title: "Scam Detector 1.5 & AI Text Reasoning | V0.3 Demo",
     date: "2026-08-07",
     thumb: {
       src: "public/images/current_scam_look.png",
@@ -689,13 +689,23 @@ var UPDATES = [
           "Improved the dataflow and architecture for badges and their popups. Each platform has their own dedicated styling.",
         ],
       },
+      {
+        media: {
+          kind: "image",
+          src: "public/images/current_scam_look.png",
+          alt: "Investi-gator's updated scam detector badging a post",
+          caption:
+            "Scam detector version 1.5 in action. Now mostly stays quiet unless a post really does look like a scam.",
+        },
+      },
+      {
+        heading: "Investi-gator V0.3 Demo",
+      },
     ],
     media: {
-      kind: "image",
-      src: "public/images/current_scam_look.png",
-      alt: "Investi-gator's updated scam detector badging a post",
-      caption:
-        "Scam detector version 1.5 in action. Now mostly stays quiet unless a post really does look like a scam.",
+      kind: "embed",
+      src: "https://www.youtube.com/embed/T0WW2zn9Hpw",
+      title: "Investi-gator V0.3 Demo",
     },
     /* Currently working on */
     whatsNext: [
